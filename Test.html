@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Information</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            background: linear-gradient(90deg, red, orange, yellow, green, cyan, blue, violet, red);
+            background-size: 400% 400%;
+            animation: rainbow 15s linear infinite, fadeIn 2s ease-in-out;
+            font-family: Arial, sans-serif;
+        }
+
+        @keyframes rainbow {
+            0%   { background-position: 0% 50%; }
+            100% { background-position: 400% 50%; }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        .avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 2px solid black; /* Viền đen mảnh 2px */
+            margin-bottom: 15px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            color: white;
+            text-shadow: 0 0 5px #00fff2, 0 0 10px #00fff2, 0 0 15px #00fff2;
+            margin: 5px 0;
+        }
+
+        .link-box {
+            background-color: rgba(30, 30, 30, 0.7);
+            padding: 8px 15px;
+            border-radius: 10px;
+            display: inline-block;
+            margin-top: 5px;
+        }
+
+        a {
+            color: #00ccff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .discord {
+            color: #00ccff;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="E:\Bill\Pictures\Avatar circle.png" class="avatar">
+        <h1>Shark Tan</h1>
+        <div class="link-box">
+            <p style="color:white;">
+                TikTok: <a href="https://www.tiktok.com/@shark_tan1308">@shark_tan1308</a><br>
+                Facebook: <a href="https://www.facebook.com/shark.tan1308">Tan Nhat</a><br>
+                Discord: <span class="discord">tanprogrammer#0</span>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
